@@ -1,0 +1,24 @@
+{
+    "imgHeight": 224,
+    "imgWidth": 224,
+    "batchSize": 32,
+    "numClasses": 10,
+    "classNames": [
+        "butterfly",
+        "cat",
+        "chicken",
+        "cow",
+        "dog",
+        "elephant",
+        "horse",
+        "sheep",
+        "spider",
+        "squirrel"
+    ],
+    "optimizer": "AdamW",
+    "learningRate": 0.0003,
+    "weightDecay": 0.00027,
+    "reduceLROnPlateau": true,
+    "architecture": "8_conv_4_pool_global_average_pool_dense_dropout_output",
+    "dropoutRate": "0.20/0.25/0.35"
+}
